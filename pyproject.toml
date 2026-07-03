@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "s3-nuke"
+version = "0.1.0"
+description = "Bulk-delete S3 bucket contents with regex include/exclude filters."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "boto3>=1.34.0",
+]
+
+[project.scripts]
+s3-nuke = "s3_nuke:main"
+
+[tool.setuptools]
+py-modules = ["s3_nuke"]
